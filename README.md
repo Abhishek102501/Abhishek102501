@@ -1,161 +1,102 @@
 <div align="center">
 
-<!-- Dynamic Typing Header -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Abhishek+%F0%9F%91%8B;Full-Stack+Java+Developer;Spring+Boot+%2B+React+Engineer;DSA+%7C+Problem+Solver+%7C+Builder" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Abhishek+Dubey+%F0%9F%91%8B;Java+%2F+Spring+Boot+Developer;AI+%2B+Full-Stack+Builder;MCA+%4027+%7C+KIET+Ghaziabad" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Abhishek102501&color=00d9ff&style=flat-square&label=Profile+Views" />
-&nbsp;
-<a href="https://github.com/Abhishek102501?tab=followers">
-  <img src="https://img.shields.io/github/followers/Abhishek102501?label=Followers&style=flat-square&color=00d9ff" />
-</a>
+<a href="https://chiku-frontend.onrender.com"><img src="https://img.shields.io/badge/Portfolio-CHIKU-00D9FF?style=for-the-badge&logo=render&logoColor=black" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/abhishek-dubey-jd/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:abhi.shek.897984@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<img src="https://komarev.com/ghpvc/?username=Abhishek102501&color=00d9ff&style=for-the-badge&label=Profile+Views" alt="Profile views" />
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
-```java
-public class Abhishek {
-
-    String name        = "Abhishek Dubey";
-    String role        = "Full-Stack Developer";
-    String education   = "MCA @ KIET Ghaziabad (2025–2027)";
-    String location    = "Delhi-NCR, India 🇮🇳";
-
-    String[] stack     = {"Java", "Spring Boot", "React", "Node.js", "TypeScript"};
-    String[] interests = {"Full-Stack Dev", "DSA", "AI/ML Integration", "Open Source"};
-
-    String status      = "Open to opportunities 🚀";
-
-    void currentlyDoing() {
-        System.out.println("🔨 Building: BrandVerse — fashion discovery platform");
-        System.out.println("🤖 Exploring: AI-powered web apps");
-        System.out.println("⚡ Grinding: LeetCode DSA every day");
-        System.out.println("🌍 Contributing: Open Source Projects");
-    }
-}
-```
+- 🎓 **MCA '27** at **KIET Group of Institutions, Ghaziabad** — SGPA **8.56/10**, no backlogs
+- 💻 Java / Spring Boot backend developer who also builds AI products end-to-end
+- 🧠 Working with **RAG, LLMs, embeddings and vector search** (Gemini, Groq, MongoDB Atlas Vector Search)
+- 🌱 Previously: Java Developer Intern at **Xcentic Technologies** (Spring Boot REST APIs, JWT/Spring Security, Hibernate/JPA, MySQL, microservices)
+- ☁️ **AWS Certified Cloud Practitioner**
+- 🚀 **Open to SDE / Full-Stack / AI Engineer internships** — can join within **15 days**
+- 📍 Based in Ghaziabad, India · open to Remote, Delhi NCR, Bengaluru, Hyderabad and Pune
 
 ---
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-### 💻 Languages
+| Project | What it does | Tech | Links |
+|---|---|---|---|
+| 📚 **[Studix](https://github.com/Abhishek102501/Studix-Web-App)** | AI collaborative learning platform — study rooms, real-time collaboration, voice lounge, tasks | React, Node/Express, MongoDB, Socket.IO, Redis, Firebase, Groq | [Live](https://studix-frontend.onrender.com) |
+| 🔎 **[Inquora](https://github.com/Abhishek102501/Inquora)** | AI document intelligence — upload PDFs, ask questions, get grounded answers with page citations | FastAPI, Next.js, MongoDB Atlas Vector Search, Gemini embeddings + LLM | [Live](https://inquora-frontend.onrender.com) · [API](https://inquora.onrender.com/docs) |
+| 🤖 **[CHIKU Portfolio](https://github.com/Abhishek102501/CHIKU-Portfolio)** | Interactive portfolio with an AI sidekick robot that dances to music and books meetings | React, Vite, EmailJS | [Live](https://chiku-frontend.onrender.com) |
+| 🛡️ **[NER-SHIELD](https://github.com/Abhishek102501/NER-SHIELD)** | SIH 2026 team project — geospatial intelligence platform (in progress) | Next.js, TypeScript, MapLibre, Three.js, Spring Boot, FastAPI, PostgreSQL/PostGIS | — |
+
+More builds: [Vantora CRM](https://github.com/Abhishek102501/Vantora-CRM) · [BrandVerse](https://github.com/Abhishek102501/BrandVerse) · [Catering Service](https://github.com/Abhishek102501/Catering_Service) · [LeetCode](https://github.com/Abhishek102501/LeetCode)
+
+---
+
+## Tech Stack
+
+**Languages**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🌐 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-### ⚙️ Backend
+**Backend & AI**
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### 🗄️ Database & Tools
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+**Databases & Tools**
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## GitHub Stats
 
 <div align="center">
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| 🛍️ **[BrandVerse](https://github.com/Abhishek102501/BrandVerse)** | Fashion discovery platform — explore brands, compare styles, track trends | TypeScript, React, Spring Boot |
-| 🤖 **[Deepfake Detection System](https://github.com/Abhishek102501/Deepfake-Detection-System)** | AI-powered video analysis to detect manipulated media using Computer Vision | Python, Spring Boot, React |
-| 🚗 **[Car Rental App](https://github.com/Abhishek102501/Car_Rental_App)** | Full-stack rental platform with bookings, payments & reservations | Java, Spring Boot |
-| 🍽️ **[Catering Service](https://github.com/Abhishek102501/Catering_Service)** | Modern catering platform — menus, bookings, event management | JavaScript, React, Vite |
-| 💼 **[My Portfolio](https://github.com/Abhishek102501/MyPortfolio)** | Personal developer portfolio showcasing projects & skills | JavaScript |
-| ⚔️ **[LeetCode Solutions](https://github.com/Abhishek102501/LeetCode)** | Optimized DSA solutions in Java — Arrays, Trees, DP, Graphs & more | Java |
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Abhishek102501&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-&nbsp;&nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek102501&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<div align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Abhishek102501&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="GitHub stats" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek102501&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Abhishek102501&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Abhishek102501&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Abhishek102501&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## Connect
 
 <div align="center">
 
-[![Abhishek's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Abhishek102501&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+**Portfolio:** [chiku-frontend.onrender.com](https://chiku-frontend.onrender.com) ·
+**LinkedIn:** [abhishek-dubey-jd](https://www.linkedin.com/in/abhishek-dubey-jd/) ·
+**LeetCode:** [AbhishekDubey2003](https://leetcode.com/u/AbhishekDubey2003/) ·
+**Email:** abhi.shek.897984@gmail.com
 
-</div>
-
----
-
-## 🎯 DSA Progress
-
-```
-Arrays & Strings     ████████████████████  ✅ Strong
-Linked Lists         ████████████████░░░░  🔥 Solid
-Trees & BST          ███████████████░░░░░  📈 Improving
-Dynamic Programming  ████████████░░░░░░░░  🚧 Grinding
-Graphs               ██████████░░░░░░░░░░  🏗️ Building
-```
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-dubey-jd/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhi.shek.897984@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhishek102501)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Abhishek102501/MyPortfolio)
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-⭐️ **From [Abhishek Dubey](https://github.com/Abhishek102501)** — *"Code is not just logic, it's craft."*
+⭐️ From [Abhishek Dubey](https://github.com/Abhishek102501) — *"Code is not just logic, it's craft."*
 
 </div>
