@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://chiku-frontend.onrender.com"><img src="https://img.shields.io/badge/Portfolio-CHIKU-00D9FF?style=for-the-badge&logo=render&logoColor=black" alt="Portfolio" /></a>
+<a href="https://chiku-portfolio-silk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-CHIKU-00D9FF?style=for-the-badge&logo=render&logoColor=black" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/abhishek-dubey-jd/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:abhi.shek.897984@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <img src="https://komarev.com/ghpvc/?username=Abhishek102501&color=00d9ff&style=for-the-badge&label=Profile+Views" alt="Profile views" />
@@ -31,7 +31,7 @@
 |---|---|---|---|
 | 📚 **[Studix](https://github.com/Abhishek102501/Studix-Web-App)** | AI collaborative learning platform — study rooms, real-time collaboration, voice lounge, tasks | React, Node/Express, MongoDB, Socket.IO, Redis, Firebase, Groq | [Live](https://studix-frontend.onrender.com) |
 | 🔎 **[Inquora](https://github.com/Abhishek102501/Inquora)** | AI document intelligence — upload PDFs, ask questions, get grounded answers with page citations | FastAPI, Next.js, MongoDB Atlas Vector Search, Gemini embeddings + LLM | [Live](https://inquora-frontend.onrender.com) · [API](https://inquora.onrender.com/docs) |
-| 🤖 **[CHIKU Portfolio](https://github.com/Abhishek102501/CHIKU-Portfolio)** | Interactive portfolio with an AI sidekick robot that dances to music and books meetings | React, Vite, EmailJS | [Live](https://chiku-frontend.onrender.com) |
+| 🤖 **[CHIKU Portfolio](https://github.com/Abhishek102501/CHIKU-Portfolio)** | Interactive portfolio with an AI sidekick robot that dances to music and books meetings | React, Vite, EmailJS | [Live](https://chiku-portfolio-silk.vercel.app/) |
 | 🛡️ **[NER-SHIELD](https://github.com/Abhishek102501/NER-SHIELD)** | SIH 2026 team project — geospatial intelligence platform (in progress) | Next.js, TypeScript, MapLibre, Three.js, Spring Boot, FastAPI, PostgreSQL/PostGIS | — |
 
 More builds: [Vantora CRM](https://github.com/Abhishek102501/Vantora-CRM) · [BrandVerse](https://github.com/Abhishek102501/BrandVerse) · [Catering Service](https://github.com/Abhishek102501/Catering_Service) · [LeetCode](https://github.com/Abhishek102501/LeetCode)
@@ -92,7 +92,7 @@ More builds: [Vantora CRM](https://github.com/Abhishek102501/Vantora-CRM) · [Br
 
 <div align="center">
 
-**Portfolio:** [chiku-frontend.onrender.com](https://chiku-frontend.onrender.com) ·
+**Portfolio:** [chiku-portfolio-silk.vercel.app](https://chiku-portfolio-silk.vercel.app/) ·
 **LinkedIn:** [abhishek-dubey-jd](https://www.linkedin.com/in/abhishek-dubey-jd/) ·
 **LeetCode:** [AbhishekDubey2003](https://leetcode.com/u/AbhishekDubey2003/) ·
 **Email:** abhi.shek.897984@gmail.com
