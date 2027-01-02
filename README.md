@@ -19,9 +19,9 @@
 - 💻 Java / Spring Boot backend developer who also builds AI products end-to-end
 - 🧠 Working with **RAG, LLMs, embeddings and vector search** (Gemini, Groq, MongoDB Atlas Vector Search)
 - 🌱 Previously: Java Developer Intern at **Xcentic Technologies** (Spring Boot REST APIs, JWT/Spring Security, Hibernate/JPA, MySQL, microservices)
-- ☁️ **AWS Certified Cloud Practitioner**
-- 🚀 **Open to SDE / Full-Stack / AI Engineer internships** — can join within **15 days**
-- 📍 Based in Ghaziabad, India · open to Remote, Delhi NCR, Bengaluru, Hyderabad and Pune
+- ☁️ **AWS Academy Graduate – Cloud Developing** (40-hour training)
+- 🚀 **Immediate joiner** — open to **paid internships, internships with PPO, and full-time SDE roles**
+- 📍 Based in Ghaziabad, India · open to **Remote (India), Noida / Greater Noida, Ghaziabad, Gurugram / Delhi NCR**, then Bengaluru, Hyderabad, Pune
 
 ---
 
@@ -30,9 +30,11 @@
 | Project | What it does | Tech | Links |
 |---|---|---|---|
 | 📚 **[Studix](https://github.com/Abhishek102501/Studix-Web-App)** | AI collaborative learning platform — study rooms, real-time collaboration, voice lounge, tasks | React, Node/Express, MongoDB, Socket.IO, Redis, Firebase, Groq | [Live](https://studix-frontend.onrender.com) |
-| 🔎 **[Inquora](https://github.com/Abhishek102501/Inquora)** | AI document intelligence — upload PDFs, ask questions, get grounded answers with page citations | FastAPI, Next.js, MongoDB Atlas Vector Search, Gemini embeddings + LLM | [Live](https://inquora-frontend.onrender.com) · [API](https://inquora.onrender.com/docs) |
+| 🔎 **[Inquora](https://github.com/Abhishek102501/Inquora)** | AI document intelligence — upload PDFs, ask questions, get grounded answers with page citations | FastAPI, Next.js, MongoDB Atlas Vector Search, Gemini embeddings + LLM | [Live](https://inquora-puce.vercel.app) · [API docs](https://inquora-api.onrender.com/docs) |
 | 🤖 **[CHIKU Portfolio](https://github.com/Abhishek102501/CHIKU-Portfolio)** | Interactive portfolio with an AI sidekick robot that dances to music and books meetings | React, Vite, EmailJS | [Live](https://chiku-portfolio-silk.vercel.app/) |
-| 🛡️ **[NER-SHIELD](https://github.com/Abhishek102501/NER-SHIELD)** | SIH 2026 team project — geospatial intelligence platform (in progress) | Next.js, TypeScript, MapLibre, Three.js, Spring Boot, FastAPI, PostgreSQL/PostGIS | — |
+| 🛡️ **[NER-SHIELD](https://github.com/Abhishek102501/NER-SHIELD)** | SIH 2026 team project — landslide-risk geospatial intelligence (in progress; ML/agent services not yet deployed) | Next.js, TypeScript, MapLibre, Three.js, Spring Boot, FastAPI, PostgreSQL/PostGIS | [Live](https://ner-shield-frontend.onrender.com) |
+| 📦 **[PeerFile](https://github.com/Abhishek102501/peerfile)** | P2P chunked file distribution — 256KB chunks, SHA-256 verification, rarest-first swarm, QR room links | Spring Boot, React, WebRTC, WebSocket | [Live](https://peerfile.vercel.app) |
+| 🩺 **[github-doctor](https://github.com/Abhishek102501/github-doctor)** | GitHub profile & repository health analyzer — deterministic scoring, quick wins, HTML/Markdown/JSON reports, 251 tests | Python (stdlib only), GitHub REST API | CLI — install from repo |
 
 More builds: [Vantora CRM](https://github.com/Abhishek102501/Vantora-CRM) · [BrandVerse](https://github.com/Abhishek102501/BrandVerse) · [Catering Service](https://github.com/Abhishek102501/Catering_Service) · [LeetCode](https://github.com/Abhishek102501/LeetCode)
 
